@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <style>
+  body {
+    background-image: url('—Pngtree—abstract geometric background in black_5784387.jpg'); /* Путь к изображению */
+    background-repeat: no-repeat;        /* Не повторять */
+    background-position: center;         /* Центрировать */
+    background-attachment: fixed;        /* Фиксация при прокрутке */
+    background-size: cover;              /* Растянуть на весь экран */
+  }
+</style>
+    <style>
+  body {
+    text-shadow: 3px 3px 3px #ababab;
+  }
+  </style>
+    <style>
+div {
+  width: 100px;
+  height: 100px;
+  background: red;
+  position: relative;
+  animation: myfirst 5s 2;
+  animation-direction: alternate;
+}
+
+@keyframes myfirst {
+  0%   {background: red; left: 0px; top: 0px;}
+  25%  {background: yellow; left: 200px; top: 0px;}
+  50%  {background: blue; left: 200px; top: 200px;}
+  75%  {background: green; left: 0px; top: 200px;}
+  100% {background: red; left: 0px; top: 0px;}
+}
+</style>
+    <meta charset="UTF-8">
+    <title>Создание сайтов</title>
+</head>
+<body bgcolor="#FFFFFF">
+<table
+    border="1"
+    align="center"
+    rules="rows"
+    style="width:80%; ">
+    <tr>
+        <td>
+<table
+    border="1"
+    bgcolor="#000000"
+    cellpadding="10"
+    style="width:100%; border-radius:5px; background-image: url('16160cb34a7342ae84ffa48a39b8a298.png'); background-size: cover;">
+
+    <tr>
+        <th>
+            <h1 style="color:#FFFFFF">Создание сайтов HTML,CSS,JavaScript</h1>
+        </th>
+    </tr>
+
+</table>
+
+
+<table
+    border="1"
+    bgcolor="#FFFFFF"
+    cellpadding="10"
+    style="width:100%; border-radius:5px;">
+
+<tr>
+<td
+    rowspan="2"
+    style="width:80%">
+  <h1>JavaScript</h1>
+    <p style="text-indent:20px">JavaScript (англ. /ˈdʒɑːvəskrɪpt/; аббр. JS) — мультипарадигменный язык программирования. Поддерживает объектно-ориентированный, императивный и функциональный стили. Является реализацией спецификации ECMAScript (стандарт ECMA-262[2]).</p>
+    <p style="text-indent:20px">Это язык прграммирования сайтов.</p>
+    <p Id="demo">JavaScript может изменять содержимое HTML.</p>
+    <button type="button" onclick='document.getElementById("demo").innerHTML = "Привет JavaScript!"'>Нажмите на меня!</button>
+    <p>А что бы сделать также пишем:<br>
+    &lt;button type="button" onclick='document.getElementById("demo").innerHTML = "Привет JavaScript!"'&gt;Нажмите на меня!&lt;/button&gt;<br>
+    В "&lt;p&gt;" мы должны написать Id="demo"</p>
+    <img id="bulb" src="icons8-light-off-100.png" width="100">
+<button onclick="toggleBulb()">Вкл</button>
+
+<script>
+function toggleBulb() {
+    let bulb = document.getElementById('bulb');
+    if (bulb.src.match("bulb-on")) {
+        bulb.src = "icons8-light-off-100.png"; // Выключаем
+    } else {
+        bulb.src = "icons8-light-on-100.png";  // Включаем
+    }
+}
+</script>
+      <p style="text=indent:20px">Что бы сделать эту лампочку нужно прописать всего лишь это:<br>
+    &lt;img id="bulb" src="bulb-off.png" width="100"&gt;<br>
+&lt;button onclick="toggleBulb()"&gt;Вкл/Выкл&lt;/button&gt;<br>
+<br>
+&lt;script&gt;<br>
+function toggleBulb() {<br>
+    let bulb = document.getElementById('bulb');<br>
+    if (bulb.src.match("bulb-on")) {<br>
+        bulb.src = "bulb-off.png"; // Выключаем<br>
+    } else {<br>
+        bulb.src = "bulb-on.png";  // Включаем<br>
+    }<br>
+}<br>
+&lt;/script&gt;<br>
+Но картинки указывайте свои</p>
+
+
+</td>
+</table>
+
+<td  bgcolor="#800000">
+    <h3>Menu</h3>
+    <p>
+<a href="Страница1.html">
+<span style="margin-left:5px;">HTML</span>
+</a>
+</p>
+<p>
+<a href="Страница2.html">
+    <span style="margin-left:5px;">CSS</span>
+</a>
+</p>
+    <p>
+        <a href="Страница3.html">
+             <span style="margin-left:5px;">JavaScript</span>
+        </a>
+    </p>
+        <p>
+            <a href="MyProject.html">
+    <span style="margin-left:5px;">Главная</span>
+            </a>
+        </p>
+    </td>
+    </tr>
+</table>
+</body>
+</html>
